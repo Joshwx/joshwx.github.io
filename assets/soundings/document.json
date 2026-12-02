@@ -1,10 +1,18 @@
 {
-  "run_time": "2026-12-01 12:00",
-  "generated_at": "2026-12-01T17:08:30Z",
+  "run_time": "2026-12-02 00:00",
+  "generated_at": "2026-12-02T11:28:54Z",
   "frames": [
     {
       "site": "BNA",
       "file": "sounding_BNA.png"
+    },
+    {
+      "site": "ILN",
+      "file": "sounding_ILN.png"
+    },
+    {
+      "site": "ILX",
+      "file": "sounding_ILX.png"
     },
     {
       "site": "SGF",
